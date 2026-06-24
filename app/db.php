@@ -1,8 +1,9 @@
 <?php 
     class DataBase {
+        //ПЕРЕМЕНЫЕ ДЛЯ ПОДКЛЮЧЕНИЯ К БД
         private $servername = "localhost";
         private $username = "root";
-        private $password = "Hanteron23!";
+        private $password = "********";
         private $bdname = "sys";
         private $port = 3300;
         public $conn;
