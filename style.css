@@ -258,8 +258,8 @@ main .news-page .news-page-description .news-page-text .page-button {
 main .news-page .news-page-description img {
   width: 740px;
   height: 570px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 main .news-date {
   font-size: 16px;
@@ -302,4 +302,4 @@ footer hr {
 footer span {
   font-size: 20px;
   font-weight: 400;
-}/*# sourceMappingURL=style.css.map */
+}
