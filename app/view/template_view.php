@@ -14,6 +14,9 @@
             <img src="images/logo 1.png" alt="">
             <span>ГАЛАКТИЧЕСКИЙ ВЕСТНИК</span>
         </div>
+        <?php if(explode('?', explode('/', $_SERVER['REQUEST_URI'])[2])[0] == 'news.php'):?>
+            <hr>
+        <?php endif?>
     </header>
     <main>
     <?php include 'app/view/' . $content_view;?>
