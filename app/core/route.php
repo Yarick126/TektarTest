@@ -1,15 +1,16 @@
 <?php
 class Route {
+    function mb_ucfirst($str) {
+        $fc = mb_strtoupper(mb_substr($str, 0, 1));
+        return $fc . mb_substr($str, 1);
+    }
     public static function start() {
 
         $controller_name = 'Main';
         $action_name = 'default';
         $params = 4;
         $routes = explode('/', $_SERVER['REQUEST_URI']);
-        function mb_ucfirst($str) {
-            $fc = mb_strtoupper(mb_substr($str, 0, 1));
-            return $fc . mb_substr($str, 1);
-        }
+
         if(!empty($routes[2])){
             $page_param = explode('?', $routes[2]);
             if($page_param[0] != 'index.php'){
